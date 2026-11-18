@@ -8,9 +8,9 @@
 
 <br><br>
 
-<a href="https://linkedin.com/in/jefferdaniel0320"><img src="https://img.shields.io/badge/LinkedIn-jefferdaniel0320-7AA2F7?style=flat-square&logo=linkedin&logoColor=1A1B26&labelColor=1A1B26" alt="LinkedIn"></a>
-<img src="https://img.shields.io/badge/Santa_Marta-Colombia-BB9AF7?style=flat-square&logo=googlemaps&logoColor=1A1B26&labelColor=1A1B26" alt="Santa Marta, Colombia">
-<img src="https://img.shields.io/badge/Estado-Abierto_a_oportunidades-9ECE6A?style=flat-square&logo=githubsponsors&logoColor=1A1B26&labelColor=1A1B26" alt="Abierto a oportunidades">
+<a href="https://linkedin.com/in/jefferdaniel0320"><img src="https://img.shields.io/badge/LinkedIn-jefferdaniel0320-7AA2F7?style=flat-square&logo=linkedin&logoColor=C0CAF5&labelColor=24283B" alt="LinkedIn"></a>
+<img src="https://img.shields.io/badge/Santa_Marta-Colombia-BB9AF7?style=flat-square&logo=googlemaps&logoColor=C0CAF5&labelColor=24283B" alt="Santa Marta, Colombia">
+<img src="https://img.shields.io/badge/Estado-Abierto_a_oportunidades-9ECE6A?style=flat-square&logo=githubsponsors&logoColor=C0CAF5&labelColor=24283B" alt="Abierto a oportunidades">
 
 </div>
 
@@ -24,7 +24,7 @@ Creo en la técnica Feynman: *para dominar algo hay que enseñarlo*.
 
 ## `> qué hago`
 
-| | |
+| Área | Qué hago |
 |---|---|
 | **Sistemas multiagente** | Orquestadores con Claude Code que reparten el trabajo entre agentes especializados (diseño, E2E, seguridad, datos, diagnóstico). |
 | **Automatización de QA** | Pruebas E2E con Playwright + Cucumber generadas desde planes de prueba en Azure DevOps vía MCP. |
