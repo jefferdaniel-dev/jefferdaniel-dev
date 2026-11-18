@@ -35,6 +35,7 @@ Creo en la técnica Feynman: *para dominar algo hay que enseñarlo*.
 
 ## `> stack`
 
+<p>
 <img src="https://img.shields.io/badge/Python-7AA2F7?style=flat-square&logo=python&logoColor=1A1B26" alt="Python">
 <img src="https://img.shields.io/badge/Claude_Code-BB9AF7?style=flat-square&logo=anthropic&logoColor=1A1B26" alt="Claude Code">
 <img src="https://img.shields.io/badge/n8n-FF9E64?style=flat-square&logo=n8n&logoColor=1A1B26" alt="n8n">
@@ -46,6 +47,7 @@ Creo en la técnica Feynman: *para dominar algo hay que enseñarlo*.
 <img src="https://img.shields.io/badge/JavaScript-E0AF68?style=flat-square&logo=javascript&logoColor=1A1B26" alt="JavaScript">
 <img src="https://img.shields.io/badge/Git-F7768E?style=flat-square&logo=git&logoColor=1A1B26" alt="Git">
 <img src="https://img.shields.io/badge/Power_Platform-7AA2F7?style=flat-square&logo=powerapps&logoColor=1A1B26" alt="Power Platform">
+</p>
 
 <br>
 
